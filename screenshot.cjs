@@ -1,0 +1,3 @@
+// Fixed viewport evidence with the same isolated session policy as DOM collection.
+const helpers=require('./browser-context.cjs'),visual=require('./visual-capture.cjs');
+(async()=>{let browser;try{const profile=helpers.profile();browser=await helpers.launch(helpers.playwright());const context=await helpers.context(browser,process.argv[2],profile);const page=await context.newPage();await page.goto(process.argv[2],{waitUntil:'domcontentloaded',timeout:Number(process.argv[4])*1000});try{await page.waitForLoadState('networkidle',{timeout:3000})}catch{}await visual.capture(page,process.argv[3],10000)}catch(e){process.stderr.write(e.message);process.exitCode=1}finally{await browser?.close()}})();

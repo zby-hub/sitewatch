@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#112322">
+  <title>观域 · 网站安全运营</title>
+  <link rel="stylesheet" href="/style.css?v=20261204-monitor-site-list">
+</head>
+<body>
+  <aside>
+    <div class="brand"><span class="brand-emblem" aria-hidden="true"></span><b class="brand-hanzi">观域</b><span class="brand-wordmark" lang="en">SITEWATCH</span></div>
+    <div class="workspace">本地工作空间 <small>网站安全监测与运营</small></div>
+    <nav id="nav" aria-label="主导航"></nav>
+    <footer>本地独立版 <b>v0.8</b><br>SQLite · 本机探测节点</footer>
+  </aside>
+  <main>
+    <header>
+      <div id="breadcrumb">工作台</div>
+      <div class="header-right"><span class="header-service"><span class="status-dot"></span>本地服务</span><button class="icon" onclick="route('inbox')">消息通知 <b id="unread">0</b></button><button class="icon" onclick="refresh()">刷新</button></div>
+    </header>
+    <div id="view"><div class="empty">正在连接本地服务…</div></div>
+  </main>
+  <dialog id="modal"></dialog>
+  <div id="toast"></div>
+  <script src="/app.js?v=20261204-monitor-site-list"></script>
+</body>
+</html>
