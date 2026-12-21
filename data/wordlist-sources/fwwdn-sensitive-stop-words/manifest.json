@@ -1,0 +1,43 @@
+{
+  "repo": "https://github.com/fwwdn/sensitive-stop-words",
+  "license": "Apache-2.0",
+  "sha": "a7d06bb1c321e669943b6841570d9da6dad8ce2b",
+  "date": "2026-03-10T06:52:06Z",
+  "files": [
+    {
+      "file": "广告.txt",
+      "bytes": 1327,
+      "sha256": "5978fb1c0f47e8849215c586682a3447a22990db0dc5ae17c1a5d07302ad4eb1"
+    },
+    {
+      "file": "政治类.txt",
+      "bytes": 3330,
+      "sha256": "bb4079468345a5ed1e630c82a43ab947828ae2c263e8702a6432bfe253d70f90"
+    },
+    {
+      "file": "色情类.txt",
+      "bytes": 2651,
+      "sha256": "2f846d586eb3f0099b1fbb53b0afee0148f09e4394912162b31eb02aee7db1d2"
+    },
+    {
+      "file": "涉枪涉爆违法信息关键词.txt",
+      "bytes": 8823,
+      "sha256": "82a319f9d2c03e6033ce51b15e03d0a18396c09d24998212c578d3056bba0dd4"
+    },
+    {
+      "file": "网址.txt",
+      "bytes": 233741,
+      "sha256": "d9fca013c8b2bf3d833703303b8fe83a329622729f79d54d46730e59b87f4a9f"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 11310,
+      "sha256": "552e63d5bb2e8a2fcf52b57caa146429a63215d3590121fb2cac0345a4c1ea7a"
+    },
+    {
+      "file": "README.md",
+      "bytes": 7997,
+      "sha256": "6198621f6e07aabea486e42e79fbacaadc9673e750fd70645d97dc294f01f20f"
+    }
+  ]
+}

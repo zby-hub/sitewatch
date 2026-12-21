@@ -1,0 +1,36 @@
+{
+  "source": "https://github.com/fwwdn/sensitive-stop-words",
+  "revision": "a7d06bb1c321e669943b6841570d9da6dad8ce2b",
+  "importedAt": "2026-11-17T00:49:44.156649+00:00",
+  "categories": [
+    {
+      "category": "广告",
+      "raw": 123,
+      "unique": 120,
+      "removed": 3
+    },
+    {
+      "category": "政治",
+      "raw": 326,
+      "unique": 303,
+      "removed": 23
+    },
+    {
+      "category": "色情",
+      "raw": 304,
+      "unique": 304,
+      "removed": 0
+    },
+    {
+      "category": "涉枪涉爆",
+      "raw": 437,
+      "unique": 434,
+      "removed": 3
+    }
+  ],
+  "total": 1161,
+  "excluded": [
+    "stopword.dic（分词停止词，不是敏感词）",
+    "网址.txt（域名黑名单，不混入正文敏感词）"
+  ]
+}
