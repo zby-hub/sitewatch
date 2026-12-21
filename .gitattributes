@@ -1,0 +1,2 @@
+# Preserve original upstream bytes and checksums.
+/data/wordlist-sources/** -text
